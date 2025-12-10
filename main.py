@@ -12,7 +12,6 @@ from tensorflow.keras.optimizers import SGD
 from tensorflow.keras.optimizers.schedules import CosineDecay
 from tensorflow.keras.utils import to_categorical
 
-# ПОПЫТКА ИМПОРТА БИБЛИОТЕКИ WORD
 try:
     from docx import Document
     from docx.shared import Inches
